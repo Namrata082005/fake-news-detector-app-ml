@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Fake News Detector</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.container{
+width:550px;
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0px 10px 30px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+h1{
+color:#333;
+margin-bottom:10px;
+}
+
+.slogan{
+color:#777;
+font-size:15px;
+margin-bottom:25px;
+}
+
+input{
+width:100%;
+padding:14px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:16px;
+margin-bottom:20px;
+transition:0.3s;
+}
+
+input:focus{
+outline:none;
+border-color:#667eea;
+box-shadow:0px 0px 5px rgba(102,126,234,0.5);
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:8px;
+background:linear-gradient(135deg,#667eea,#764ba2);
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.03);
+}
+
+.result{
+margin-top:25px;
+font-size:20px;
+font-weight:bold;
+}
+
+.footer{
+margin-top:30px;
+font-size:13px;
+color:#888;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📰 Fake News Detector</h1>
+
+<p class="slogan">
+"Empowering truth with Artificial Intelligence."
+</p>
+
+<form method="POST">
+
+<input type="text" name="title" placeholder="Enter news headline..." required>
+
+<button type="submit">Analyze News</button>
+
+</form>
+
+{% if msg %}
+<div class="result">
+{{ msg }}
+</div>
+{% endif %}
+
+<div class="footer">
+</div>
+
+</div>
+
+</body>
+</html>
